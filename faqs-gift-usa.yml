@@ -1,0 +1,28 @@
+faqs:
+  - question: Are these offers for real?
+    answer: Yes. Every starter kit comes with a free Pinter (worth {pinterWorth}) and free delivery. Everything you pay goes on their beer credit, dollar for dollar. Silver and Gold also include their first beer and glasses on us.
+  - question: Which starter kit should I choose?
+    answer: |-
+      {starterKits}
+
+      The bigger the kit, the more Fresh Beer they get before they pay a thing.
+  - question: What do I pay, and when?
+    answer: You pay once, at checkout. You don't need an account or a subscription. Any extra beers you add are the usual price, and sales tax is added at checkout.
+  - question: When do I get the gift code?
+    answer: We email you the gift code once you've paid. Forward the email or print it, then hand it over with the Pinter.
+  - question: How do they use their beer credit?
+    answer: They enter the gift code on our redeem page and set up their own Pinter Delivery Plan. They pick the beers they like, and the credit pays for each order, delivery included. There's no minimum order, and they can cancel any time. The credit has no cash value.
+  - question: Will they have to pay anything?
+    answer: No. When they sign up, we make a $1 check on their card and refund it straight away. Once the credit's used up, if they'd like to continue, their orders are the usual price. They're free to cancel any time.
+  - question: How much do the beers cost?
+    answer: Each beer pack makes 12 pints and costs $25.99 to $38.99, depending on the style and ABV. That's from just over $2 a pint.
+  - question: What beers are available?
+    answer: Crisp lagers, hazy IPAs, rich stouts and refreshing ciders, with new styles added all the time. We also work with some of the best-known breweries in the world to bring their beers to your door. In 2025, Pinter was named World Microbrewery of the Year at the World Beer Awards.
+  - question: How does the Pinter work?
+    answer: Pour a Fresh Press into the Pinter, add water, mix and let it brew. A few days later, they'll have 12 pints of fresh draft beer to tap straight from the fridge. No big kit and no mess.
+  - question: Will it arrive before Christmas?
+    answer: Order by December 15 for delivery before Christmas.
+  - question: Does the Pinter come with a warranty?
+    answer: Yes. The Pinter has a 12-month warranty from the day the gift was bought. They can contact us directly, and they won't need your details.
+  - question: Can I return the gift?
+    answer: Yes, within 30 days, as long as the gift code hasn't been used. Once it's been used, we can't accept the return. Only the person who bought the gift can return it, and we cancel the gift code once we receive it.
